@@ -7,3 +7,5 @@ Writes product descriptions from a shop owner's rough notes: benefits first in p
 Run `/product-desc-writer` followed by your rough product notes — or just say "Write a description for this product".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
